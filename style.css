@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+}
+body{
+    background-color: rgb(176, 208, 237);
+}
+html{
+    scroll-behavior: smooth;
+}
+/* navbar */
+.navbar{
+    background-color: white;
+}
+.navbar-brand{
+    color: #417da0;
+    font-weight: 700;
+}
+.navbtn{
+    padding: 5px 20px;
+    border: 1px solid #417da0;
+    border-radius: 10px;
+    font-size: 13px;
+    background-color: white;
+    transition: 0.3s ease;
+}
+.navbtn:hover{
+    background-color: #417da0;
+    color: white;
+    border: 1px solid white;
+}
+.nav-link{
+    transition: 0.3s ease;
+}
+.nav-link:hover{
+    color: #417da0;
+    font-weight: 500;
+}
+/* hero section */
+.hero{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    justify-content: center;
+    margin: 50px;
+    gap: 30px;
+}
+.herodiv{
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+.herotext{
+    font-size: 40px;
+    color: #417da0;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+.heropara{
+    margin-top: 20px;
+    font-size: 25px;
+    color: #417da0;
+}
+
+/* cards */
+.stext{
+    color: white;
+    font-weight: 600;
+}
+.card-body{
+    text-align: center;
+    margin-top: 10px;
+}
+.card-title{
+    margin-bottom: 10px;
+    color: #417da0;
+}
+/* footer */
+.footer{
+    background-color: white;
+    color: #417da0;
+    text-align: center;
+}
+.footer2{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    background-color: white;
+    color: #417da0;
+    text-align: center;
+}
+
+
+/* responsive */
+@media(max-width:768px){
+    .hero{
+        display: flex;
+        flex-direction: column;
+    }
+}
